@@ -1,0 +1,61 @@
+/* Change colors here and the whole site updates */
+:root {
+  --sky: #2C4194;
+  --dusk: #4A4FA8;
+  --frame: #4C62B8;
+  --cream: #FFF5E4;
+  --gold: #F2B33D;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(var(--sky), var(--dusk), var(--sky));
+  color: var(--cream);
+  font-family: 'Be Vietnam Pro', system-ui, sans-serif;
+  line-height: 1.6;
+  text-align: center;
+}
+
+h1, h2 { font-family: 'Playfair Display', Georgia, serif; line-height: 1.2; }
+h1 { font-size: clamp(2.2rem, 7vw, 4rem); }
+a { color: var(--cream); text-decoration: none; }
+a:hover { color: var(--gold); }
+
+nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 24px; padding: 16px; }
+header, section, footer { max-width: 1000px; margin: 0 auto; padding: 48px 20px; }
+
+/* Lanterns */
+.lamps { display: flex; justify-content: center; gap: 25vw; }
+.lamp {
+  width: 80px; height: 100px; border-radius: 50%;
+  background: repeating-linear-gradient(90deg, var(--gold) 0 10px, #E08A2E 10px 13px);
+  box-shadow: 0 0 70px 20px rgba(242, 179, 61, .5);
+}
+.dim { opacity: .55; margin-top: 30px; }
+
+.teaser { font-size: 1.3rem; }
+.button {
+  display: inline-block; padding: 12px 28px;
+  background: #C8392B; border-radius: 4px; font-weight: 600;
+}
+
+/* Film strip and gallery */
+.film, .grid {
+  display: grid; gap: 16px;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+.film {
+  padding: 36px 16px; border-radius: 6px;
+  background:
+    repeating-linear-gradient(90deg, transparent 0 10px, var(--cream) 10px 26px, transparent 26px 36px) top 10px left / 100% 16px no-repeat,
+    repeating-linear-gradient(90deg, transparent 0 10px, var(--cream) 10px 26px, transparent 26px 36px) bottom 10px left / 100% 16px no-repeat,
+    #141414;
+}
+.frame {
+  aspect-ratio: 16 / 9; background: var(--frame);
+  display: flex; align-items: center; justify-content: center;
+}
+.soon { background: radial-gradient(circle, #8A5A6E, #1C2A57); }
+
+iframe, img { max-width: 100%; }
+iframe.frame { width: 100%; border: 0; }

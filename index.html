@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Beneath the Festival Lights</title>
+  <style>
+    body{background:#fff;color:#000;font-family:system-ui,sans-serif;line-height:1.6;text-align:center;max-width:1000px;margin:0 auto;padding:20px}
+    nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+    section{padding:24px 0}
+    .film,.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+    .frame{aspect-ratio:16/9;border:1px solid #000;display:flex;align-items:center;justify-content:center;width:100%;box-sizing:border-box}
+  </style>
+</head>
+<body>
+  <nav>
+    <button onclick="showTab('home')">Home</button>
+    <button onclick="showTab('trailers')">Trailers</button>
+    <button onclick="showTab('gallery')">Gallery</button>
+    <button onclick="showTab('campaign')">Behind the campaign</button>
+  </nav>
+
+  <section class="tab" id="home">
+    <h1>Beneath the Festival Lights</h1>
+    <p class="teaser">Two sisters. One studio. How far does the light reach?</p>
+    <p>April 2–3, 2027 · Veteran’s Memorial Theatre</p>
+    <p>Tickets coming soon</p>
+    <p>Two aspiring filmmakers join Lotus Studios as the Mid-Autumn season arrives. This is the Vietnamese Student Association at UC Davis’ 45th Annual Culture Show, told one frame at a time.</p>
+  </section>
+
+  <section class="tab" id="trailers" hidden>
+    <h2>The reel</h2>
+    <p>New frames light up as the show gets closer.</p>
+    <div class="film">
+      <!-- Replace this box with YouTube's "Share > Embed" code for trailer one -->
+      <div class="frame">Trailer one</div>
+      <div class="frame">Coming soon</div>
+      <div class="frame">Coming soon</div>
+    </div>
+  </section>
+
+  <section class="tab" id="gallery" hidden>
+    <h2>Scenes from the season</h2>
+    <!-- Put photos in an "images" folder, then use:
+         <img src="images/photo1.jpg" alt="Describe the photo"> -->
+    <div class="grid">
+      <div class="frame">Photoshoot</div>
+      <div class="frame">Poster</div>
+      <div class="frame">Behind the scenes</div>
+    </div>
+  </section>
+
+  <section class="tab" id="campaign" hidden>
+    <h2>Behind the campaign</h2>
+    <p>I directed the Culture Show and planned its organic social campaign. The goal: build curiosity and sell more tickets on a $0 budget.</p>
+    <p>A very rough first logo got people asking about it.</p>
+  </section>
+
+  <footer>Vietnamese Student Association at UC Davis</footer>
+  <script>
+    function showTab(name) {
+      document.querySelectorAll('.tab').forEach(function (tab) {
+        tab.hidden = tab.id !== name;
+      });
+    }
+  </script>
+</body>
+</html>
