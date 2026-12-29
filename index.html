@@ -24,9 +24,6 @@
     padding: 12px; font: inherit; color: #000; cursor: pointer;
   }
   nav button.active { border-bottom-color: #000; font-weight: 600; }
-  img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
-  
-
   
   </style>
 </head>
@@ -38,6 +35,8 @@
     <button onclick="showTab('campaign')">Behind the campaign</button>
   </nav>
 
+
+-- Home Page --
   <section class="tab" id="home">
     <h1>Beneath the Festival Lights</h1>
     <p class="teaser">Two sisters, One lantern.</p>
@@ -48,8 +47,9 @@
       This is the Vietnamese Student Association at UC Davis’ 45th Annual Culture Show, told one frame at a time.</p>
   </section>
 
+-- Trailers --
   <section class="tab" id="trailers" hidden>
-    <h2>The reel</h2>
+    <h2>A Film Strip</h2>
     <p>New frames to be revealed as the show gets closer.</p>
     <div class="film">
       <iframe class = "frame" width="560" height="250" 
@@ -65,6 +65,7 @@
     </div>
   </section>
 
+-- Photos --
   <section class="tab" id="gallery" hidden>
     <h2>Scenes from the season</h2>
     <div class="grid">
@@ -73,6 +74,7 @@
     </div>
   </section>
 
+-- Marketing Campaign --
   <section class="tab" id="campaign" hidden>
     <h2>Behind the campaign</h2>
     <p>The goal: Make the audience curious.</p>
@@ -91,6 +93,8 @@
   </section>
 
   <footer>Vietnamese Student Association at UC Davis</footer>
+  
+-- Font and Tab Styling
   <script>
     function showTab(name) {
       document.querySelectorAll('.tab').forEach(function (tab) {
@@ -102,4 +106,3 @@
     }
   </script>
 </body>
-</html>
