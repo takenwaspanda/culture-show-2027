@@ -1,6 +1,12 @@
 <!doctype html>
 <html lang="en">
 <head>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-K8BX58B9"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Beneath the Festival Lights</title>
@@ -32,22 +38,23 @@
     <button class = "active" onclick="showTab('home')">Home</button>
     <button onclick="showTab('trailers')">Trailers</button>
     <button onclick="showTab('gallery')">Gallery</button>
-    <button onclick="showTab('campaign')">Behind the campaign</button>
+    <button onclick="showTab('about')">About</button>
+    <button onclick="showTab('campaign')">Campaign</button>
   </nav>
 
 
--- Home Page --
+<!-- Home Page -->
   <section class="tab" id="home">
     <h1>Beneath the Festival Lights</h1>
     <p class="teaser">Two sisters, One lantern.</p>
     <p>April 2–3, 2027 · Veteran’s Memorial Theatre</p>
     <p>Tickets coming soon</p>
     <p>Two aspiring filmmakers join Lotus Studios, a Vietnamese-student-run film studio, as the Mid-Autumn season arrives. 
-      They quickly learn that they must navigate community barriers, questions of belonging, and impostor syndrome. 
-      This is the Vietnamese Student Association at UC Davis’ 45th Annual Culture Show, told one frame at a time.</p>
+      They quickly learn that they must navigate community barriers, questions of belonging, and impostor syndrome.</p>      
+    <p>This is the Vietnamese Student Association at UC Davis’ 45th Annual Culture Show, told one frame at a time.</p>
   </section>
 
--- Trailers --
+<!-- Trailers -->
   <section class="tab" id="trailers" hidden>
     <h2>A Film Strip</h2>
     <p>New frames to be revealed as the show gets closer.</p>
@@ -65,7 +72,7 @@
     </div>
   </section>
 
--- Photos --
+<!-- Photos -->
   <section class="tab" id="gallery" hidden>
     <h2>Scenes from the season</h2>
     <div class="grid">
@@ -74,12 +81,38 @@
     </div>
   </section>
 
--- Marketing Campaign --
+<!-- About -->
+  <section class="tab" id="about" hidden>
+    <h2>What is VCN?</h2>
+    <p>Vietnamese Culture Night (VCN), or Culture Show, is a large event </p>
+    <p>This year marks the 45th Annual Culture Show for the Vietnamese Student Association at UC Davis (VSA at UCD), 
+        originating with the club’s founding in the early 1980s, following second-wave immigration. As such, organizations 
+        such as VSA serve as a place for students to unite under the same cultural background</p>
+  </section>
+
+<!-- Marketing Campaign -->
   <section class="tab" id="campaign" hidden>
     <h2>Behind the campaign</h2>
-    <p>The goal: Make the audience curious.</p>
-    <p>A poorly drawn logo of Lotus Studios using the Instagram draw feature.</p>
+    <p>As Culture Show Director, marketing and outreach come with the role. 
+        You want as many people as possible to come, not just for ticket sales, but to share what the 
+        club has worked so hard on (it's the most rewarding part!).</p>
+    <p>In past years, our marketing included informational graphics, a show-day countdown with themed member photoshoots, 
+        and our traditional "social media push," where every participant posts at once. These worked, but I tried seeing 
+        them from the perspective of someone with no personal tie to anyone in VSA.</p>
+    <p>I wouldn't have felt excited.</p>
+    
+    <h3>A Poorly Drawn Logo</h3>
+    <p>So I started the campaign the way I started writing the story: around a premise, a film studio run by Vietnamese and 
+        Vietnamese-American college students. It gave the show an identity I could return to again and again.</p>
+    <p>My first goal this school year was to make people curious. I posted an intentionally rough version of what would become 
+        the studio's logo: </p>
         <img src="images/LotusStudiosLogoScribble.jpg" alt="A poorly drawn logo of Lotus Studios using the Instagram draw feature." width = "100" height = "102.25">
+
+    <p>Once we publicized a mysterious profile, I thought of ways we could reveal the final logo along with the show's theme. We did so with a movie-styled trailer.</p>
+
+    <p>I wanted it to feel like a film, not an announcement. The trailer portrays a Lotus Studios intern working on a project before their deadline. They are invited out
+        to dinner by some colleagues, but declines the invitation due to being behind. However, they ultimately join them. As the intern leaves, a frame of their project,
+        "Tet Trung Thu Festival Documentary Itinerary", is revealed. Additionally, as they close their folder, the official Lotus Studios logo is revealed.</p>
 
     </div>
     <h3>Trailer one results</h3>
@@ -90,11 +123,16 @@
       <tr><td>Shares</td><td>33</td></tr>
       <tr><td>Saves</td><td>1</td></tr>
     </table>
+
+    <p>While the online impressions weren't exactly what I had hoped for, it had received positive reviews.</p>
   </section>
+
+    <p>The next part of the plan is to post similarly structured content featuring my cast.</p>
+
 
   <footer>Vietnamese Student Association at UC Davis</footer>
   
--- Font and Tab Styling
+<!-- Font and Tab Styling -->
   <script>
     function showTab(name) {
       document.querySelectorAll('.tab').forEach(function (tab) {
